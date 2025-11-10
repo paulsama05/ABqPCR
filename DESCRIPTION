@@ -1,0 +1,23 @@
+Package: ABqPCR
+Type: Package
+Title: Analysis of qPCR comparative CT data
+Version: 1.0.0
+Authors@R: c(
+    person(
+      "Paul", "Moore",
+      email = "paulcmoore82@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Functions process qPCR data generated on an Applied Biosystems machine.
+Imports: 
+    ggplot2,
+    tidyverse,
+    multcomp,
+    dplyr
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
