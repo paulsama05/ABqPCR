@@ -21,3 +21,5 @@ LazyData: true
 RoxygenNote: 7.3.3
 Depends: 
     R (>= 3.5)
+URL: https://github.com/paulsama05/ABqPCR
+BugReports: https://github.com/paulsama05/ABqPCR/issues
